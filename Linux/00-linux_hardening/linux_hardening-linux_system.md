@@ -375,12 +375,23 @@ sudo selinux-activate
 | Permissive | Violations logged only |
 | Disabled   | SELinux inactive       |
 
+SELinux config file:
+/etc/selinux/config
+
 Temporary permissive mode:
 
 ```bash
 sudo setenforce 0
 ```
 
+List the label of a file:
+```bash
+ls -lZ
+```
+List the label of a DIR:
+```bash
+ls -dZ
+```
 ### Hardening notes
 
 * Prefer enforcing mode after validation.
@@ -393,7 +404,18 @@ sudo setenforce 0
 
 Backups are part of security because recovery capability defines resilience after compromise, corruption, or ransomware.
 
-Basic rsync example:
+5 Different Types of Backups
+
+1- System backup
+    Physical system (entire image using tools such as acronis, Veeam, Commvault etc.)
+    Virtual system (snapshots)
+2- Application backup (3td party application backup solution)
+3- Database backup (Oracle dataguard, SQL backup etc.)
+4- Filesystem backup (tar, gzip directoris etc.)
+5- Disk backup or disk cloning (dd command)
+
+---
+Filesystem basic backup rsync example:
 
 ```bash
 rsync -aAXv /etc /backup/

@@ -12,7 +12,7 @@ The guides are divided into three operational hardening levels:
 
 | Level  | Goal                                                     |
 | ------ | -------------------------------------------------------- |
-| Base   | Reffer to Base File (~80%)      |
+| Base   | Reffer to Base File   |
 | Medium | Reffer to Medium File |
 | Hard   | High-security posture with layered controls (~99%)       |
 
