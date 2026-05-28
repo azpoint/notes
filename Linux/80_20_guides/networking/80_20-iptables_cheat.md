@@ -205,3 +205,23 @@ If things go sideways:
 ```bash
 sudo iptables -F && sudo iptables -P INPUT ACCEPT
 ```
+
+---
+
+## 16) Rule line number
+
+To get the line number of a rule in a table:
+
+```bash
+sudo iptables -L --line-numbers
+```
+
+---
+
+## 17) Delete a rule in a table
+
+Delete a rule in a table by line number:
+
+```bash
+sudo iptables -D INPUT 1
+```

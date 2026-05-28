@@ -144,6 +144,12 @@ Check status:
 ```bash
 sudo firewall-cmd --state
 ```
+```bash
+sudo firewall-cmd --list-all
+```
+```bash
+sudo firewall-cmd --get-services
+```
 
 ## Zones
 
@@ -160,6 +166,9 @@ List zones:
 
 ```bash
 sudo firewall-cmd --get-zones
+```
+```bash
+sudo firewall-cmd --get-active-zones
 ```
 
 ### Hardening notes
